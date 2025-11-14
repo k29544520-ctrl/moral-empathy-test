@@ -1,0 +1,5 @@
+{
+  "name": "공감 유형 진단 검사",
+  "description": "20개의 문항을 통해 당신의 공감 유형(FA, TA, FP, TP)을 진단하는 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
